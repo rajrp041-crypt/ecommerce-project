@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> "Order Confirmation" </title>
+        <link rel="stylesheet" href= "confirmation.css">
+    </head>
+    
+    <body>
+        <header>
+            <h1> My Ecom website </h1>
+
+            <nav>
+                <a href = "ecomhome.html">Home</a>
+                <a href = "homepage.html">Shop</a>
+                <a href = "cart.html">Cart</a>
+                <a href = "admin.php">Admin Dashboard</a>
+            </nav>
+        
+        </header>
+
+        <div class = "confirmationtitle">
+            <h2 id = "confirmationMessage">Order Confirmed</h2>
+            <p id = "thankyou"> Thank you for your business</p>
+            <p id = "ordernumber"></p>
+        </div>
+
+        <main class = "confirmationlayout" id = "confirmationlayout">
+            <section class = "confirmationdetails">
+                <div class = "confirmationsection">
+                    <h2>Customer Information</h2>
+                    <hr>
+                    <p id="customername"></p>
+                    <p id="email"></p>
+                    <p id="phone"></p>
+                </div>
+
+                <div class = "confirmationsection">
+                    <h2>Shipping Address</h2>
+                    <hr>
+                    <p id="address"></p>
+                    <p id="apartment"></p>
+                    <p id="citystatezip"></p>
+                </div>
+
+                <div class = "confirmationsection">
+                    <h2>Delivery Method</h2>
+                    <p id="delivery"></p>
+                </div>
+
+                <div class = "confirmationsection">
+                    <h2>Payment Method</h2>
+                    <p>Test Card</p>
+                </div>
+            </section>
+
+            <aside class = "ordersummary">
+                <h2>Order Summary</h2>
+                <hr>
+
+                <div id="orderItems"></div>
+                <hr>
+
+                <p>Subtotal: $<span id="subtotal">0.00</span></p>
+                <p>Shipping: $<span id="shipping">0.00</span></p>
+                <p>Tax: $<span id="tax">0.00</span></p>
+                <p>Discount: $<span id="discount">0.00</span></p>
+
+                <hr>
+
+                <h3> Total: $<span id="total"> 0.00</span></h3>
+
+            </aside>
+        </main>
+
+        <div class = "confirmationbutton">
+            <a class = "continuebutton" href = "homepage.html">
+                Continue Shopping
+            </a>
+        </div>
+
+        <script src = "confirmation.js"></script>
+    </body>
+</html>
+

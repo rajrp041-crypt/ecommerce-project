@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> "My e-commerce site" </title>
+        <link rel="stylesheet" href= "stylecommerce.css">
+    </head>
+<!----------------->
+    <body>
+        <header>
+            <h1> My Ecom website </h1>
+
+            <nav>
+                <a href = "ecomhome.html">Home</a>
+                <a href = "homepage.html">Shop</a>
+                <a href = "cart.html">Cart</a>
+                <a href = "admin.php">Admin Dashboard</a>
+            </nav>
+        
+        </header>
+
+        <div class = "promotion">
+            Free shipping for orders over $50 Code: SAVE50 &nbsp&nbsp | &nbsp&nbsp  $50 off orders $200+  &nbsp&nbsp | &nbsp&nbsp  New members get free shipping
+        </div>
+        <nav class = "categorybar">
+            <a href = "homepage.html"> All Products</a>
+            <a href = "homepage.html?category=electronics">  Electronics</a>
+            <a href = "homepage.html?category=healthandwellness"> Health and Wellness</a>
+            <a href = "homepage.html?category=clothing"> Clothing</a>
+        </nav>
+<!----------------->
+        <main class="layout">
+            <aside class = "sidebar">
+                
+            <h2> Filter </h2>
+
+            <h3>Price </h3>
+            <div class = "priceslider">        
+                <span>$0</span>
+                <input type = "range" id = "priceRange"
+                        min="0" max="500" value="500"
+                        oninput = "updatePrice()">
+                <span>$<span id="priceValue">500</span></span>
+            </div>
+
+            <hr>
+                                                                
+            <h3>Availibility </h3>
+            <input type = "checkbox" id="inStock"> In stock
+            <br>
+            <input type = "checkbox" id="outStock"> Out of stock
+            <br><br>
+            <button onclick ="applyFilters()"> Apply Filters </button>    
+
+            </aside>
+<!----------------->
+            <br>
+<!-----------------><!-----------------><!-----------------><!-----------------><!----------------->
+            <section class = "products">
+                <article data-category = "electronics"
+                    data-price="79.99"
+                    data-stock = "yes" data-id="1020">
+                    <img src = "images/1020.jpg">
+                    <p class = "itemname"> Headphones </p>
+                    <p class = "price"> $79.99 </p>
+                    <p class = "itemnum"> 1020 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "electronics"
+                    data-price="99.99"
+                    data-stock = "yes" data-id="1021">
+                    <img src = "images/1021.jpg">
+                    <p class = "itemname"> Keyboard </p>
+                    <p class = "price"> $99.99 </p>
+                    <p class = "itemnum"> 1021 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "electronics"
+                    data-price="129.99"
+                    data-stock = "yes"  data-id="1022">
+                    <img src = "images/1022.jpg">
+                    <p class = "itemname"> Mouse </p>
+                    <p class = "price"> $129.99 </p>
+                    <p class = "itemnum"> 1022 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <!-----------------><!-----------------><!-----------------><!-----------------><!----------------->    
+                <article data-category = "clothing"
+                    data-price="19.99"
+                    data-stock = "yes" data-id="2020">
+                    <img src = "images/2020.jpg">
+                    <p class = "itemname"> Shirt </p>
+                    <p class = "price"> $19.99 </p>
+                    <p class = "itemnum"> 2020 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "clothing"
+                    data-price="29.99"
+                    data-stock = "yes" data-id="2021">
+                    <img src = "images/2021.jpg">
+                    <p class = "itemname"> Shirt </p>
+                    <p class = "price"> $29.99 </p>
+                    <p class = "itemnum"> 2021 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "clothing"
+                    data-price="29.99"
+                    data-stock = "yes" data-id="2022">
+                    <img src = "images/2022.jpg">
+                    <p class = "itemname"> Shorts </p>
+                    <p class = "price"> $29.99 </p>
+                    <p class = "itemnum"> 2022 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <!-----------------><!-----------------><!-----------------><!-----------------><!----------------->   
+
+                <article data-category = "healthandwellness"
+                    data-price="49.99"
+                    data-stock = "yes" data-id="3020">
+                    <img src = "images/3020.jpg">
+                    <p class = "itemname"> Dumbells </p>
+                    <p class = "price"> $49.99 </p>
+                    <p class = "itemnum"> 3020 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "healthandwellness"
+                    data-price="19.99"
+                    data-stock = "yes" data-id="3021">
+                    <img src = "images/3021.jpg">
+                    <p class = "itemname"> Vitamins </p>
+                    <p class = "price"> $19.99 </p>
+                    <p class = "itemnum"> 3021 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+
+                <article data-category = "healthandwellness"
+                    data-price="9.99"
+                    data-stock = "yes"  data-id="3022">
+                    <img src = "images/3022.jpg">
+                    <p class = "itemname"> Bandages </p>
+                    <p class = "price"> $9.99 </p>
+                    <p class = "itemnum"> 3022 </p>
+                    <button class = "addtocart"> Add to Cart </button>
+                </article>
+        
+
+            </section>
+<!-----------------><!-----------------><!-----------------><!-----------------><!----------------->    
+
+        </main>
+        <script src = "ecomm.js"></script>
+    </body>
+</html>

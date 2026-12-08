@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> "Checkout" </title>
+        <link rel="stylesheet" href= "checkout.css">
+    </head>
+    
+    <body>
+        <header>
+            <h1> My Ecom website </h1>
+
+            <nav>
+                <a href = "ecomhome.html">Home</a>
+                <a href = "homepage.html">Shop</a>
+                <a href = "cart.html">Cart</a>
+                <a href = "admin.php">Admin Dashboard</a>
+            </nav>
+        
+        </header>
+
+        <div class = "promotion">
+            Free shipping for orders over $50  &nbsp&nbsp | &nbsp&nbsp  $50 off orders $200+  &nbsp&nbsp | &nbsp&nbsp  New members get free shipping
+        </div>
+        <h2 class = "checkouttitle">Checkout</h2>
+
+        <form id="checkoutForm" class="checkoutlayout">
+            <section class = "checkoutdetails">
+                <div class = "checkoutsection">
+                    <h2>Personal Information</h2>
+
+                    <label> First Name </label>
+                    <input type = "text" id = "firstName" required>
+
+                    <label> Last Name </label>
+                    <input type = "text" id = "lastName" required>
+
+                    <label> Email </label>
+                    <input type = "email" id = "email" required>
+
+                    <label> Phone Number </label>
+                    <input type = "tel" id = "phone" required>
+                </div>
+
+                <div class = "checkoutsection">
+                    <h2>Shipping Address</h2>
+                    
+                    <label>Street Address </label>
+                    <input type="text" id = "address" required>
+
+                    <label>Apartment/Unit </label>
+                    <input type="text" id = "apartment">
+
+                    <label>City </label>
+                    <input type="text" id = "city" required>
+
+                    <label>State </label>
+                    <input type="text" id = "state" required>
+
+                    <label>Zip Code </label>
+                    <input type="text" id = "zip" pattern = "[0-9]{5}" required>
+                </div>
+
+                <div class = "checkoutsection">
+                    <h2> Delivery Method </h2>
+
+                    <label class = "deliveryoption">
+                        <input type = "radio" name = "delivery" value = "standard" onchange = "calculateTotal()">
+                        Standard Delivery (3-5 Business Days)
+                    </label>
+
+                    <label class = "deliveryoption">
+                        <input type = "radio" name = "delivery" value = "nextday" checked onchange = "calculateTotal()">
+                        Next-Day Delivery (+$9.99)
+                    </label>
+                </div>
+                
+                <div class = "checkoutsection">
+                    <h2>Payment Method </h2>
+
+                    <p>Test Card</p>
+                </div>
+            </section>
+
+            <aside class = "ordersummary">
+                <h2>Order Summary</h2>
+                <hr>
+                <div id = "orderItems"></div>
+                <hr>
+
+                <p>Subtotal: $<span id="subtotal">0.00</span></p>
+                <p>Shipping: $<span id="shipping">0.00</span></p>
+                <p>Tax: $<span id="tax">0.00</span></p>
+                <p>Discount: $<span id="discount">0.00</span></p>
+                
+
+                <div class ="promocode">
+                    <input type="text" id="promoCode" placeholder="Enter Promo Code">
+                    <button type="button" onclick="applyPromo()">
+                        Apply
+                    </button>
+                </div>
+
+                <p id="promoMessage"></p>
+                <hr>
+
+                <h3> Total: $<span id="total"> 0.00</span></h3>
+                <button type = "submit" class = "placeorder" id = "placeOrderButton">
+                    Place Order
+                </button>
+
+                <a class = "continueshopping" href="cart.html">
+                    Return to Cart
+                </a>
+            </aside>
+        </form>
+        <script src = "checkout.js"></script>
+    </body>
+</html>

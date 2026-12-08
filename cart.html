@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> "My e-commerce site" </title>
+        <link rel="stylesheet" href= "cart.css">
+    </head>
+<!----------------->
+    <body>
+        <header>
+            <h1> My Ecom website </h1>
+
+            <nav>
+                <a href = "ecomhome.html">Home</a>
+                <a href = "homepage.html">Shop</a>
+                <a href = "cart.html">Cart</a>
+                <a href = "admin.php">Admin Dashboard</a>
+            </nav>
+        
+        </header>
+
+        <div class = "promotion">
+            Free shipping for orders over $50  &nbsp&nbsp | &nbsp&nbsp  $50 off orders $200+  &nbsp&nbsp | &nbsp&nbsp  New members get free shipping
+        </div>
+        <h2 class = "carttitle">Shopping Cart</h2>
+
+<!------
+        <nav class = "categorybar">
+            <a href = "homepage.html"> All Products</a>
+            <a href = "homepage.html?category=electronics">  Electronics</a>
+            <a href = "homepage.html?category=healthandwellness"> Health and Wellness</a>
+            <a href = "homepage.html?category=clothing"> Clothing</a>
+        </nav>
+--->
+<!----   -->
+        <main class = "cartlayout">
+            <section class = "cartitems" id="cartItems"> </section>
+            <aside class = "ordersummary">
+                <h2>Order Summary</h2>
+                <hr>
+                <p>Subtotal: $<span id="subtotal">0.00</span></p>
+                <p>Tax: $<span id="tax">0.00</span></p>
+                <hr>
+                <h3>Total: $<span id="total">0.00</span></h3>
+
+                <a class="checkoutbutton" href="checkout.html">
+                    Proceed to checkout
+                </a>
+
+                <a class="continueshopping" href="homepage.html">
+                    Continue Shopping
+                </a>
+
+            </aside>
+
+        </main>
+        <script src = "cart.js"></script>
+    </body>
+</html>

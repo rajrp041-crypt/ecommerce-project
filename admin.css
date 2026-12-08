@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+    font-family: arial;
+}
+
+h1{
+    background-color:red;
+    color:white;
+    text-align:center;
+    border: 4px solid red;
+    border-width: 10px;
+    border-radius:10px;
+    /*box-shadow: 4px 4px gray;*/
+}
+
+header{
+    background-color: red;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+header h1{
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+.adminsection{
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.adminsection h2{
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.adminsection input,
+.adminsection select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button{
+    background-color: black;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: gray;
+}
+
+button:disabled{
+    background-color: lightgray;
+    cursor: not-allowed;
+}
+
+.adminlayout{
+    padding: 20px;
+}
+
+#addProductForm{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td{
+    padding: 15px;
+    border: 1px solid lightgray;
+    text-align: center;
+}
+
+th{
+    background-color: black;
+    color: white;
+}
+
+.removebutton{
+    background-color: red;
+}
+
+.logoutform{
+    display: flex;
+    justify-content: flex-end;
+    margin: 15px 20px;
+}
+
+.logoutform button{
+    background-color: red;
+    padding: 10px 20px;
+}
+
+.logoutform button:hover{
+    background-color: gray;
+}

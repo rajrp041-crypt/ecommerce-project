@@ -1,0 +1,191 @@
+body{
+    margin: 0;
+    font-family: arial;
+}
+
+h1{
+    background-color:red;
+    color:white;
+    text-align:center;
+    border: 4px solid red;
+    border-width: 10px;
+    border-radius:10px;
+    /*box-shadow: 4px 4px gray;*/
+}
+
+header{
+    background-color: red;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+header h1{
+    margin: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+}
+
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+.promotion{
+    background-color: whitesmoke;
+    text-align: center;
+    padding: 15px;
+    margin-top: 15px;
+}
+
+.ordersummary{
+    flex: 3;
+    min-width: 0;
+    background-color: whitesmoke;
+    padding: 25px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    position: sticky;
+    top: 20px;
+}
+
+.ordersummary h2{
+    margin-top: 0;
+}
+
+.ordersummary p{
+    font-size: 18px;
+    margin: 18px 0;
+}
+
+.ordersummary h3{
+    font-size: 24px;
+}
+
+.continueshopping{
+    display:block;
+    text-align: center;
+    color: black;
+    margin-top: 15px;
+}
+
+.checkoutlayout{
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+}
+
+.checkouttitle{
+    margin: 25px;
+    font-size: 30px;
+}
+
+.checkoutitems{
+    flex: 1;
+    min-width: 0;
+}
+
+.checkoutsection{
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.checkoutsection h2{
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.checkoutsection label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.checkoutdetails{
+    flex: 7;
+    min-width: 0;
+}
+
+.checkoutsection input[type="text"],
+.checkoutsection input[type="email"],
+.checkoutsection input[type="tel"]{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    box-sizing: border-box; 
+    font-size: 14px;
+}
+
+.deliveryoption{
+    padding: 15px;
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+.orderitem{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid lightgray;
+}
+
+.promocode{
+    display:flex;
+    gap: 10px;
+}
+
+.promocode input{
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+}
+
+.promocode button{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+#promoMessage{
+    font-size: 14px;
+}
+
+.placeorder{
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.placeorder:hover{
+    background-color: gray;
+}
+
+.placeorder:disabled{
+    background-color: lightgray;
+    cursor: not-allowed;
+}
